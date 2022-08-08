@@ -17,5 +17,10 @@ Assuming this works you should have the client version running on your computer 
 9. Open the Expo client on your device (using the same WiFi). Expo should show Libreschemas from your computer running.  Just click to launch and the App should run.
 10. LibreSchemas Client by default connects to our [LibreSchemas Server](https://github.com/LibreSchemas/libreschemas-server-api-react) hosted on [api.libreschemas.org](https://api.libreschemas.org).  You'll want to run your own [LibreSchemas Server](https://github.com/LibreSchemas/libreschemas-server-api-react) on your computer and edit the .env file to set API_URL to your <localhost:port>.
 
+## Encountering errors or functionality not working as expected
+You will sometimes have to debug your app to find out why is it not working.  The [React Native Documentation](https://reactnative.dev/), [Expo Documentation][(https://nextjs.org/docs/getting-started](https://docs.expo.dev/)), [React Native Paper](https://callstack.github.io/react-native-paper/) and [React Navigation](https://reactnavigation.org/docs/getting-started/) are helpful in learning and fixing most issues. You will have to be careful not to confuse bugs with LibreSchemas Server as LibreSchemas Server serves the Schemas to LibreSchemas Client.
+
+Googling error messages can also show posts from helpful sites like [Stackoverflow](https://stackoverflow.com/) where others encounter similar problems to you. It can sometimes be trial and error but this is how you grow confidence and build experience. Taking regular breaks can be beneficial as well.
+
 ## Volunteers needed
 LibreSchemas is maintained by volunteers and requires more volunteers to maintain this repository.  If you are interested in learning the skills above or are already proficient then please read [Contributing](https://www.libreschemas.org/contributing) and [Contact Us](https://www.libreschemas.org/contact-us) to get involved.
