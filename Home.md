@@ -9,6 +9,8 @@ The LibreSchemas project is a collection of Free and Open Source Software (FOSS)
 6. The first command you need to run in the **libreschemas-client** directory is:
 `npm install --legacy-peer-deps`
 This installs all the packages listed in the `package.json` file into `node_modules` (We are using Node.JS).  All these packages come from [NPM](https://www.npmjs.com).
+7. On your Android device or IOS (iPhone or iPad) you need to download the Expo Client from Google Play or the Apple App Store.
+  Download: [Expo Client on Google Play](https://play.google.com/store/apps/details?id=host.exp.exponent) or [Expo Client on App Store](https://apps.apple.com/us/app/expo-go/id982107779).
 
 ## Volunteers needed
 LibreSchemas is maintained by volunteers and requires more volunteers to maintain this repository.  If you are interested in learning the skills above or are already proficient then please read [Contributing](https://www.libreschemas.org/contributing) and [Contact Us](https://www.libreschemas.org/contact-us) to get involved.
