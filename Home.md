@@ -7,7 +7,7 @@ The LibreSchemas project is a collection of Free and Open Source Software (FOSS)
 3. You need to open a Command Window in Windows or Terminal for Mac. For Windows: Press Windows+R to open “Run” box. Type “cmd” and then click “OK” to open a regular Command Prompt. Mac: Open Finder, Go to Application, Utilities and Click on Terminals.
 5. You will need to become familiar with using the [Command line](https://developer.mozilla.org/en-US/docs/Learn/Tools_and_testing/Understanding_client-side_tools/Command_line) interface.  You need to go to the directory where **libreschemas-client** is installed (Git checkout) or unzipped. This involves typing `cd YourDirName` etc..
 6. The first command you need to run in the **libreschemas-client** directory is:
-`npm install`
+`npm install --legacy-peer-deps`
 This installs all the packages listed in the `package.json` file into `node_modules` (We are using Node.JS).  All these packages come from [NPM](https://www.npmjs.com).
 
 ## Volunteers needed
