@@ -13,6 +13,9 @@ This installs all the packages listed in the `package.json` file into `node_modu
   Download: [Expo Client on Google Play](https://play.google.com/store/apps/details?id=host.exp.exponent) or [Expo Client on App Store](https://apps.apple.com/us/app/expo-go/id982107779).
 8. Back to your computer, you need to run in the **libreschemas-client** directory:
 `expo start`
+Assuming this works you should have the client version running on your computer ready to be picked up by an Expo Client.
+9. Open the Expo client on your device (using the same WiFi). Expo should show Libreschemas from your computer running.  Just click to launch and the App should run.
+10. LibreSchemas Client by default connects to our [LibreSchemas Server](https://github.com/LibreSchemas/libreschemas-server-api-react) hosted on [api.libreschemas.org](https://api.libreschemas.org).  You'll want to run your own [LibreSchemas Server](https://github.com/LibreSchemas/libreschemas-server-api-react) on your computer and edit the .env file to set API_URL to your <localhost:port>.
 
 ## Volunteers needed
 LibreSchemas is maintained by volunteers and requires more volunteers to maintain this repository.  If you are interested in learning the skills above or are already proficient then please read [Contributing](https://www.libreschemas.org/contributing) and [Contact Us](https://www.libreschemas.org/contact-us) to get involved.
